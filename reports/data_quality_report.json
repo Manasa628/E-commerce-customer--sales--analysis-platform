@@ -1,0 +1,252 @@
+{
+  "report_title": "Phase 1: Enterprise Data Quality and Validation Report",
+  "generated_at": "2026-08-24 05:46:52",
+  "status": "PASSED_WITH_REMEDIANTS",
+  "datasets_summary": [
+    {
+      "dataset_name": "Customers",
+      "primary_key": "Customer_ID",
+      "raw_row_count": 5015,
+      "cleaned_row_count": 5000,
+      "rows_removed": 15,
+      "raw_duplicate_pk_count": 15,
+      "cleaned_duplicate_pk_count": 0,
+      "raw_null_summary": {
+        "Customer_ID": 0,
+        "Customer_Name": 0,
+        "Gender": 0,
+        "Age": 41,
+        "City": 0,
+        "State": 0,
+        "Registration_Date": 0
+      },
+      "cleaned_null_summary": {
+        "Customer_ID": 0,
+        "Customer_Name": 0,
+        "Gender": 0,
+        "Age": 0,
+        "City": 0,
+        "State": 0,
+        "Registration_Date": 0
+      },
+      "columns_before": [
+        "Customer_ID",
+        "Customer_Name",
+        "Gender",
+        "Age",
+        "City",
+        "State",
+        "Registration_Date"
+      ],
+      "columns_after": [
+        "Customer_ID",
+        "Customer_Name",
+        "Gender",
+        "Age",
+        "City",
+        "State",
+        "Registration_Date"
+      ],
+      "quality_status": "EXCELLENT (100% Validated)"
+    },
+    {
+      "dataset_name": "Products",
+      "primary_key": "Product_ID",
+      "raw_row_count": 505,
+      "cleaned_row_count": 500,
+      "rows_removed": 5,
+      "raw_duplicate_pk_count": 5,
+      "cleaned_duplicate_pk_count": 0,
+      "raw_null_summary": {
+        "Product_ID": 0,
+        "Product_Name": 0,
+        "Category": 0,
+        "Sub_Category": 0,
+        "Brand": 0,
+        "Cost_Price": 0,
+        "Selling_Price": 0
+      },
+      "cleaned_null_summary": {
+        "Product_ID": 0,
+        "Product_Name": 0,
+        "Category": 0,
+        "Sub_Category": 0,
+        "Brand": 0,
+        "Cost_Price": 0,
+        "Selling_Price": 0
+      },
+      "columns_before": [
+        "Product_ID",
+        "Product_Name",
+        "Category",
+        "Sub_Category",
+        "Brand",
+        "Cost_Price",
+        "Selling_Price"
+      ],
+      "columns_after": [
+        "Product_ID",
+        "Product_Name",
+        "Category",
+        "Sub_Category",
+        "Brand",
+        "Cost_Price",
+        "Selling_Price"
+      ],
+      "quality_status": "EXCELLENT (100% Validated)"
+    },
+    {
+      "dataset_name": "Orders",
+      "primary_key": "Order_ID",
+      "raw_row_count": 30025,
+      "cleaned_row_count": 29934,
+      "rows_removed": 91,
+      "raw_duplicate_pk_count": 25,
+      "cleaned_duplicate_pk_count": 0,
+      "raw_null_summary": {
+        "Order_ID": 0,
+        "Customer_ID": 0,
+        "Product_ID": 0,
+        "Order_Date": 0,
+        "Quantity": 0,
+        "Discount": 0,
+        "Payment_Method": 0,
+        "Order_Status": 0
+      },
+      "cleaned_null_summary": {
+        "Order_ID": 0,
+        "Customer_ID": 0,
+        "Product_ID": 0,
+        "Order_Date": 0,
+        "Quantity": 0,
+        "Discount": 0,
+        "Payment_Method": 0,
+        "Order_Status": 0,
+        "Gross_Revenue": 0,
+        "Discount_Amount": 0,
+        "Net_Revenue": 0,
+        "COGS": 0,
+        "Profit": 0,
+        "Profit_Margin_Pct": 0,
+        "Order_Month": 0,
+        "Order_Year": 0
+      },
+      "columns_before": [
+        "Order_ID",
+        "Customer_ID",
+        "Product_ID",
+        "Order_Date",
+        "Quantity",
+        "Discount",
+        "Payment_Method",
+        "Order_Status"
+      ],
+      "columns_after": [
+        "Order_ID",
+        "Customer_ID",
+        "Product_ID",
+        "Order_Date",
+        "Quantity",
+        "Discount",
+        "Payment_Method",
+        "Order_Status",
+        "Gross_Revenue",
+        "Discount_Amount",
+        "Net_Revenue",
+        "COGS",
+        "Profit",
+        "Profit_Margin_Pct",
+        "Order_Month",
+        "Order_Year"
+      ],
+      "quality_status": "EXCELLENT (100% Validated)"
+    },
+    {
+      "dataset_name": "Shipping",
+      "primary_key": "Shipping_ID",
+      "raw_row_count": 30025,
+      "cleaned_row_count": 29934,
+      "rows_removed": 91,
+      "raw_duplicate_pk_count": 25,
+      "cleaned_duplicate_pk_count": 0,
+      "raw_null_summary": {
+        "Shipping_ID": 0,
+        "Order_ID": 0,
+        "Shipping_Date": 2993,
+        "Delivery_Date": 5258,
+        "Shipping_Cost": 0,
+        "Delivery_Status": 0
+      },
+      "cleaned_null_summary": {
+        "Shipping_ID": 0,
+        "Order_ID": 0,
+        "Shipping_Date": 2982,
+        "Delivery_Date": 5243,
+        "Shipping_Cost": 0,
+        "Delivery_Status": 0,
+        "Shipping_Days": 2982,
+        "Delivery_Days": 5243
+      },
+      "columns_before": [
+        "Shipping_ID",
+        "Order_ID",
+        "Shipping_Date",
+        "Delivery_Date",
+        "Shipping_Cost",
+        "Delivery_Status"
+      ],
+      "columns_after": [
+        "Shipping_ID",
+        "Order_ID",
+        "Shipping_Date",
+        "Delivery_Date",
+        "Shipping_Cost",
+        "Delivery_Status",
+        "Shipping_Days",
+        "Delivery_Days"
+      ],
+      "quality_status": "EXCELLENT (100% Validated)"
+    },
+    {
+      "dataset_name": "Reviews",
+      "primary_key": "Review_ID",
+      "raw_row_count": 15000,
+      "cleaned_row_count": 14966,
+      "rows_removed": 34,
+      "raw_duplicate_pk_count": 0,
+      "cleaned_duplicate_pk_count": 0,
+      "raw_null_summary": {
+        "Review_ID": 0,
+        "Order_ID": 0,
+        "Rating": 0,
+        "Review_Date": 0,
+        "Review_Text": 127
+      },
+      "cleaned_null_summary": {
+        "Review_ID": 0,
+        "Order_ID": 0,
+        "Rating": 0,
+        "Sentiment": 0,
+        "Review_Date": 0,
+        "Review_Text": 0
+      },
+      "columns_before": [
+        "Review_ID",
+        "Order_ID",
+        "Rating",
+        "Review_Date",
+        "Review_Text"
+      ],
+      "columns_after": [
+        "Review_ID",
+        "Order_ID",
+        "Rating",
+        "Sentiment",
+        "Review_Date",
+        "Review_Text"
+      ],
+      "quality_status": "EXCELLENT (100% Validated)"
+    }
+  ],
+  "overall_health_score": 98.6
+}

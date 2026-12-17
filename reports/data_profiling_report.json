@@ -1,0 +1,209 @@
+{
+  "profiling_timestamp": "2026-08-24T05:46:54.383488",
+  "kpis": {
+    "total_customers": 5000,
+    "total_products": 500,
+    "total_orders": 29934,
+    "total_shipping_records": 29934,
+    "total_reviews": 14966,
+    "total_gross_revenue": 449096040.76,
+    "total_net_revenue": 414515048.79,
+    "total_profit": 84906035.14,
+    "total_discount_disbursed": 34580991.97,
+    "average_order_value": 13847.63,
+    "overall_profit_margin_pct": 20.48,
+    "average_product_rating": 4.07
+  },
+  "customer_demographics": {
+    "gender_distribution": {
+      "Male": 1984,
+      "Female": 2004,
+      "Other": 1012
+    },
+    "top_states": {
+      "Maharashtra": 922,
+      "Karnataka": 662,
+      "Delhi": 643,
+      "Telangana": 474,
+      "Tamil Nadu": 446,
+      "Gujarat": 413,
+      "West Bengal": 339,
+      "Uttar Pradesh": 302,
+      "Rajasthan": 173,
+      "Kerala": 161
+    },
+    "age_statistics": {
+      "mean": 36.7,
+      "median": 35.0,
+      "min": 18,
+      "max": 64
+    }
+  },
+  "category_performance": [
+    {
+      "category": "Beauty & Personal Care",
+      "order_volume": 5775,
+      "net_revenue": 14043292.72,
+      "product_catalog_count": 98
+    },
+    {
+      "category": "Sports & Fitness",
+      "order_volume": 5236,
+      "net_revenue": 31152253.74,
+      "product_catalog_count": 88
+    },
+    {
+      "category": "Electronics",
+      "order_volume": 5122,
+      "net_revenue": 297523144.09,
+      "product_catalog_count": 86
+    },
+    {
+      "category": "Home & Kitchen",
+      "order_volume": 4970,
+      "net_revenue": 26405843.94,
+      "product_catalog_count": 81
+    },
+    {
+      "category": "Books & Stationery",
+      "order_volume": 4532,
+      "net_revenue": 6262317.14,
+      "product_catalog_count": 75
+    },
+    {
+      "category": "Fashion & Apparel",
+      "order_volume": 4299,
+      "net_revenue": 39128197.16,
+      "product_catalog_count": 72
+    }
+  ],
+  "payment_method_distribution": {
+    "UPI": 12488,
+    "Credit Card": 6458,
+    "Debit Card": 4311,
+    "Net Banking": 2530,
+    "Cash on Delivery": 2322,
+    "EMI": 1226,
+    "Digital Wallet": 599
+  },
+  "order_status_distribution": {
+    "Delivered": 23439,
+    "Shipped": 2261,
+    "Cancelled": 1519,
+    "Processing": 1463,
+    "Returned": 1252
+  },
+  "reviews_and_sentiment": {
+    "ratings_distribution": {
+      "1": 899,
+      "2": 853,
+      "3": 1757,
+      "4": 4261,
+      "5": 7196
+    },
+    "sentiment_breakdown": {
+      "Positive": 11457,
+      "Negative": 1752,
+      "Neutral": 1757
+    },
+    "average_rating": 4.07
+  },
+  "monthly_sales_trend": [
+    {
+      "month": "2023-01",
+      "net_revenue": 424936.13
+    },
+    {
+      "month": "2023-02",
+      "net_revenue": 1167810.31
+    },
+    {
+      "month": "2023-03",
+      "net_revenue": 1329240.92
+    },
+    {
+      "month": "2023-04",
+      "net_revenue": 2972069.91
+    },
+    {
+      "month": "2023-05",
+      "net_revenue": 2162510.63
+    },
+    {
+      "month": "2023-06",
+      "net_revenue": 4296119.25
+    },
+    {
+      "month": "2023-07",
+      "net_revenue": 4329199.71
+    },
+    {
+      "month": "2023-08",
+      "net_revenue": 7748881.02
+    },
+    {
+      "month": "2023-09",
+      "net_revenue": 5579420.6
+    },
+    {
+      "month": "2023-10",
+      "net_revenue": 10422058.88
+    },
+    {
+      "month": "2023-11",
+      "net_revenue": 11432526.85
+    },
+    {
+      "month": "2023-12",
+      "net_revenue": 10744729.95
+    },
+    {
+      "month": "2024-01",
+      "net_revenue": 14095050.16
+    },
+    {
+      "month": "2024-02",
+      "net_revenue": 13685543.79
+    },
+    {
+      "month": "2024-03",
+      "net_revenue": 13916108.23
+    },
+    {
+      "month": "2024-04",
+      "net_revenue": 20644410.62
+    },
+    {
+      "month": "2024-05",
+      "net_revenue": 22168444.42
+    },
+    {
+      "month": "2024-06",
+      "net_revenue": 22565110.7
+    },
+    {
+      "month": "2024-07",
+      "net_revenue": 28545960.15
+    },
+    {
+      "month": "2024-08",
+      "net_revenue": 29216741.22
+    },
+    {
+      "month": "2024-09",
+      "net_revenue": 31526166.67
+    },
+    {
+      "month": "2024-10",
+      "net_revenue": 37737039.14
+    },
+    {
+      "month": "2024-11",
+      "net_revenue": 45683759.5
+    },
+    {
+      "month": "2024-12",
+      "net_revenue": 72121210.03
+    }
+  ]
+}

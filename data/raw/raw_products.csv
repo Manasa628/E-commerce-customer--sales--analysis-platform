@@ -1,0 +1,506 @@
+Product_ID,Product_Name,Category,Sub_Category,Brand,Cost_Price,Selling_Price
+PROD-0001,Wildcraft Classic Bags & Luggage 370,Fashion & Apparel,Bags & Luggage,Wildcraft,5250.81,7191.77
+PROD-0002,Cockatoo Ultra Gym & Fitness Equipment 258,Sports & Fitness,Gym & Fitness Equipment,Cockatoo,6511.19,9448.67
+PROD-0003,Hawkins Smart Cookware & Dinnerware 249,Home & Kitchen,Cookware & Dinnerware,Hawkins,449.47,647.91
+PROD-0004,Dell Compact Laptop 471,Electronics,Laptops,Dell,91884.02,144890.86
+PROD-0005,Dell Classic Laptop 387,Electronics,Laptops,Dell,104461.21,131381.45
+PROD-0006,Sennheiser Compact Audio & Headphone 952,Electronics,Audio & Headphones,Sennheiser,5129.12,6186.46
+PROD-0007,Cosco Deluxe Outdoor & Sports Gear 443,Sports & Fitness,Outdoor & Sports Gear,Cosco,3313.81,4763.21
+PROD-0008,Minimalist Classic Skincare 537,Beauty & Personal Care,Skincare,Minimalist,248.37,321.07
+PROD-0009,S Chand Prime Academic & Professional 560,Books & Stationery,Academic & Professional,S Chand,1394.54,1829.83
+PROD-0010,Prestige Wireless Cookware & Dinnerware 456,Home & Kitchen,Cookware & Dinnerware,Prestige,380.95,516.17
+PROD-0011,Nivia Premium Yoga & Wellne 817,Sports & Fitness,Yoga & Wellness,Nivia,961.25,1282.90
+PROD-0012,Xiaomi Lite Smartphone 208,Electronics,Smartphones,Xiaomi,45596.59,58507.40
+PROD-0013,Philips Pro Small Appliance 197,Home & Kitchen,Small Appliances,Philips,1126.76,1791.60
+PROD-0014,TP-Link Classic Computer Accessorie 231,Electronics,Computer Accessories,TP-Link,6529.66,8618.13
+PROD-0015,Reynolds Wireless Office Stationery 882,Books & Stationery,Office Stationery,Reynolds,386.00,595.72
+PROD-0016,Samsung Essential Smartwatches & Wearable 414,Electronics,Smartwatches & Wearables,Samsung,15028.91,24154.63
+PROD-0017,Mamaearth Prime Skincare 926,Beauty & Personal Care,Skincare,Mamaearth,1419.21,1849.44
+PROD-0018,Kuber Industries Classic Storage & Organization 345,Home & Kitchen,Storage & Organization,Kuber Industries,1138.26,1831.11
+PROD-0019,Milton Premium Storage & Organization 511,Home & Kitchen,Storage & Organization,Milton,831.72,1042.99
+PROD-0020,D'Decor Compact Home Decor 828,Home & Kitchen,Home Decor,D'Decor,1457.36,2067.74
+PROD-0021,Kuber Industries Deluxe Storage & Organization 985,Home & Kitchen,Storage & Organization,Kuber Industries,185.13,271.26
+PROD-0022,Penguin Essential Fiction & Non-Fiction 641,Books & Stationery,Fiction & Non-Fiction,Penguin,373.50,482.99
+PROD-0023,Ajmal Smart Fragrance 274,Beauty & Personal Care,Fragrances,Ajmal,790.98,1284.68
+PROD-0024,Colorbar Pro Makeup 393,Beauty & Personal Care,Makeup,Colorbar,806.84,1220.54
+PROD-0025,Realme Prime Smartphone 177,Electronics,Smartphones,Realme,29732.58,41382.65
+PROD-0026,Rupa Dynamic Fiction & Non-Fiction 574,Books & Stationery,Fiction & Non-Fiction,Rupa,384.76,516.05
+PROD-0027,Kent Eco Small Appliance 808,Home & Kitchen,Small Appliances,Kent,8860.11,12851.07
+PROD-0028,Decathlon Portable Gym & Fitness Equipment 607,Sports & Fitness,Gym & Fitness Equipment,Decathlon,4082.21,5241.83
+PROD-0029,Home Centre Dynamic Home Decor 711,Home & Kitchen,Home Decor,Home Centre,1585.41,2445.83
+PROD-0030,Bloomsbury Dynamic Fiction & Non-Fiction 757,Books & Stationery,Fiction & Non-Fiction,Bloomsbury,200.78,259.80
+PROD-0031,Levis Max Men's Casual Wear 596,Fashion & Apparel,Men's Casual Wear,Levis,841.16,1282.36
+PROD-0032,Red Tape Premium Footwear 211,Fashion & Apparel,Footwear,Red Tape,4661.15,6599.16
+PROD-0033,Rupa Pro Fiction & Non-Fiction 475,Books & Stationery,Fiction & Non-Fiction,Rupa,392.85,601.63
+PROD-0034,Samsung Compact Smartwatches & Wearable 749,Electronics,Smartwatches & Wearables,Samsung,14265.93,19220.30
+PROD-0035,Morphy Richards Wireless Small Appliance 548,Home & Kitchen,Small Appliances,Morphy Richards,3395.97,4692.65
+PROD-0036,FabIndia Smart Women's Ethnic Wear 174,Fashion & Apparel,Women's Ethnic Wear,FabIndia,560.29,721.23
+PROD-0037,Fossil Premium Watches & Accessorie 831,Fashion & Apparel,Watches & Accessories,Fossil,1395.82,2171.32
+PROD-0038,Nivia Pro Yoga & Wellne 737,Sports & Fitness,Yoga & Wellness,Nivia,737.04,1203.63
+PROD-0039,Nikon Premium Cameras & Accessorie 220,Electronics,Cameras & Accessories,Nikon,48144.58,62984.96
+PROD-0040,FabIndia Deluxe Women's Ethnic Wear 850,Fashion & Apparel,Women's Ethnic Wear,FabIndia,471.38,705.74
+PROD-0041,Minimalist Plus Skincare 653,Beauty & Personal Care,Skincare,Minimalist,1090.41,1394.62
+PROD-0042,Story@Home Lite Home Decor 860,Home & Kitchen,Home Decor,Story@Home,359.48,427.09
+PROD-0043,SS Essential Outdoor & Sports Gear 513,Sports & Fitness,Outdoor & Sports Gear,SS,4122.33,5314.81
+PROD-0044,FabIndia Deluxe Women's Ethnic Wear 222,Fashion & Apparel,Women's Ethnic Wear,FabIndia,3268.10,5087.12
+PROD-0045,Head & Shoulders Portable Haircare 128,Beauty & Personal Care,Haircare,Head & Shoulders,548.87,739.32
+PROD-0046,Rupa Premium Fiction & Non-Fiction 283,Books & Stationery,Fiction & Non-Fiction,Rupa,151.23,235.09
+PROD-0047,Bloomsbury Dynamic Fiction & Non-Fiction 272,Books & Stationery,Fiction & Non-Fiction,Bloomsbury,270.79,381.57
+PROD-0048,Boldfit Ergonomic Yoga & Wellne 598,Sports & Fitness,Yoga & Wellness,Boldfit,1901.15,2350.28
+PROD-0049,Colorbar Prime Makeup 561,Beauty & Personal Care,Makeup,Colorbar,2090.27,3351.88
+PROD-0050,Samsung Wireless Smartphone 133,Electronics,Smartphones,Samsung,49659.31,61538.07
+PROD-0051,Skybags Deluxe Bags & Luggage 268,Fashion & Apparel,Bags & Luggage,Skybags,1538.70,2097.36
+PROD-0052,Lifelong Eco Gym & Fitness Equipment 744,Sports & Fitness,Gym & Fitness Equipment,Lifelong,2506.58,3212.18
+PROD-0053,Milton Smart Storage & Organization 964,Home & Kitchen,Storage & Organization,Milton,311.83,506.00
+PROD-0054,Camlin Plus Office Stationery 746,Books & Stationery,Office Stationery,Camlin,277.81,378.89
+PROD-0055,Strauss Classic Yoga & Wellne 223,Sports & Fitness,Yoga & Wellness,Strauss,1746.88,2252.47
+PROD-0056,Cosco Compact Outdoor & Sports Gear 584,Sports & Fitness,Outdoor & Sports Gear,Cosco,3992.95,4800.46
+PROD-0057,Engage Compact Fragrance 184,Beauty & Personal Care,Fragrances,Engage,2055.45,2450.25
+PROD-0058,The Derma Co Portable Skincare 569,beauty & personal care,Skincare,The Derma Co,1957.68,2325.65
+PROD-0059,Tupperware Eco Storage & Organization 561,Home & Kitchen,Storage & Organization,Tupperware,1505.05,2488.06
+PROD-0060,Milton Compact Storage & Organization 650,Home & Kitchen,Storage & Organization,Milton,1460.20,2327.09
+PROD-0061,Lifelong Plus Gym & Fitness Equipment 870,Sports & Fitness,Gym & Fitness Equipment,Lifelong,4902.34,6196.32
+PROD-0062,Mamaearth Max Skincare 933,Beauty & Personal Care,Skincare,Mamaearth,1017.90,1329.19
+PROD-0063,Fastrack Max Watches & Accessorie 515,Fashion & Apparel,Watches & Accessories,Fastrack,7575.88,12339.23
+PROD-0064,Decathlon Eco Gym & Fitness Equipment 659,Sports & Fitness,Gym & Fitness Equipment,Decathlon,3011.15,4229.08
+PROD-0065,Plum Ergonomic Skincare 483,Beauty & Personal Care,Skincare,Plum,1426.56,1762.16
+PROD-0066,Kent Portable Small Appliance 114,Home & Kitchen,Small Appliances,Kent,4966.97,6994.81
+PROD-0067,Nikon Wireless Cameras & Accessorie 583,Electronics,Cameras & Accessories,Nikon,33409.42,44432.82
+PROD-0068,Reynolds Ergonomic Office Stationery 524,Books & Stationery,Office Stationery,Reynolds,429.38,569.20
+PROD-0069,Amazfit Deluxe Smartwatches & Wearable 527,Electronics,Smartwatches & Wearables,Amazfit,10565.63,12618.88
+PROD-0070,Fogg Wireless Fragrance 808,Beauty & Personal Care,Fragrances,Fogg,1152.85,1783.37
+PROD-0071,Cultsport Pro Gym & Fitness Equipment 340,Sports & Fitness,Gym & Fitness Equipment,Cultsport,9927.83,13473.36
+PROD-0072,Apple Compact Laptop 560,Electronics,Laptops,Apple,92966.26,128177.22
+PROD-0073,Bloomsbury Prime Fiction & Non-Fiction 737,Books & Stationery,Fiction & Non-Fiction,Bloomsbury,357.32,505.15
+PROD-0074,Head & Shoulders Eco Haircare 846,Beauty & Personal Care,Haircare,Head & Shoulders,1123.09,1424.58
+PROD-0075,Cockatoo Compact Gym & Fitness Equipment 130,Sports & Fitness,Gym & Fitness Equipment,Cockatoo,8343.74,10345.17
+PROD-0076,Strauss Portable Yoga & Wellne 177,Sports & Fitness,Yoga & Wellness,Strauss,1486.11,1761.55
+PROD-0077,Digitek Pro Cameras & Accessorie 369,Electronics,Cameras & Accessories,Digitek,2881.15,3610.30
+PROD-0078,Adidas Plus Footwear 948,Fashion & Apparel,Footwear,Adidas,1307.16,1793.03
+PROD-0079,Tresemme Essential Haircare 283,Beauty & Personal Care,Haircare,Tresemme,384.91,473.40
+PROD-0080,W for Woman Pro Women's Ethnic Wear 895,Fashion & Apparel,Women's Ethnic Wear,W for Woman,908.10,1305.91
+PROD-0081,VIP Smart Bags & Luggage 470,Fashion & Apparel,Bags & Luggage,VIP,1133.06,1681.48
+PROD-0082,Fire-Boltt Ergonomic Smartwatches & Wearable 277,Electronics,Smartwatches & Wearables,Fire-Boltt,21271.78,27413.61
+PROD-0083,HP Portable Laptop 536,Electronics,Laptops,HP,107678.31,126853.98
+PROD-0084,Wild Stone Ergonomic Fragrance 504,Beauty & Personal Care,Fragrances,Wild Stone,1893.94,3038.52
+PROD-0085,Canon Wireless Cameras & Accessorie 237,Electronics,Cameras & Accessories,Canon,41725.10,56643.12
+PROD-0086,Cosco Smart Outdoor & Sports Gear 509,Sports & Fitness,Outdoor & Sports Gear,Cosco,1927.98,2540.95
+PROD-0087,Timex Prime Watches & Accessorie 448,Fashion & Apparel,Watches & Accessories,Timex,13021.99,19940.02
+PROD-0088,Arihant Deluxe Academic & Professional 734,Books & Stationery,Academic & Professional,Arihant,1098.86,1660.06
+PROD-0089,Nykaa Dynamic Makeup 515,Beauty & Personal Care,Makeup,Nykaa,323.04,401.76
+PROD-0090,Story@Home Compact Home Decor 340,Home & Kitchen,Home Decor,Story@Home,2050.41,2415.47
+PROD-0091,Morphy Richards Lite Small Appliance 972,Home & Kitchen,Small Appliances,Morphy Richards,4467.21,6016.09
+PROD-0092,Solimo Premium Home Decor 248,Home & Kitchen,Home Decor,Solimo,613.24,763.20
+PROD-0093,Zebronics Essential Computer Accessorie 296,Electronics,Computer Accessories,Zebronics,7248.57,8766.60
+PROD-0094,Cockatoo Smart Gym & Fitness Equipment 554,Sports & Fitness,Gym & Fitness Equipment,Cockatoo,2546.37,3457.04
+PROD-0095,Boldfit Plus Yoga & Wellne 115,Sports & Fitness,Yoga & Wellness,Boldfit,1127.92,1412.46
+PROD-0096,Solimo Plus Home Decor 189,Home & Kitchen,Home Decor,Solimo,3726.16,4835.76
+PROD-0097,Camlin Eco Office Stationery 167,Books & Stationery,Office Stationery,Camlin,442.37,726.10
+PROD-0098,Noise Wireless Smartwatches & Wearable 877,Electronics,Smartwatches & Wearables,Noise,9625.26,13034.58
+PROD-0099,Philips Prime Small Appliance 270,Home & Kitchen,Small Appliances,Philips,4018.81,4882.76
+PROD-0100,FabIndia Ergonomic Women's Ethnic Wear 652,Fashion & Apparel,Women's Ethnic Wear,FabIndia,942.47,1536.59
+PROD-0101,Hawkins Prime Cookware & Dinnerware 410,Home & Kitchen,Cookware & Dinnerware,Hawkins,2488.15,3032.94
+PROD-0102,Scholastic Prime Fiction & Non-Fiction 187,Books & Stationery,Fiction & Non-Fiction,Scholastic,539.17,668.94
+PROD-0103,Roadster Plus Men's Casual Wear 354,Fashion & Apparel,Men's Casual Wear,Roadster,2615.56,3417.60
+PROD-0104,The Derma Co Portable Skincare 577,Beauty & Personal Care,Skincare,The Derma Co,1142.57,1791.36
+PROD-0105,JBL Eco Audio & Headphone 331,Electronics,Audio & Headphones,JBL,7498.46,8873.49
+PROD-0106,Casio Max Watches & Accessorie 230,fashion & apparel,Watches & Accessories,Casio,8215.09,10463.96
+PROD-0107,Boldfit Max Yoga & Wellne 278,Sports & Fitness,Yoga & Wellness,Boldfit,350.23,536.64
+PROD-0108,Seagate Dynamic Computer Accessorie 243,Electronics,Computer Accessories,Seagate,6608.04,8888.30
+PROD-0109,Borosil Portable Cookware & Dinnerware 273,Home & Kitchen,Cookware & Dinnerware,Borosil,4215.80,5056.71
+PROD-0110,Nykaa Dynamic Makeup 421,Beauty & Personal Care,Makeup,Nykaa,1633.74,2652.18
+PROD-0111,Prestige Classic Cookware & Dinnerware 753,Home & Kitchen,Cookware & Dinnerware,Prestige,2493.05,3162.53
+PROD-0112,Pigeon Ergonomic Cookware & Dinnerware 958,Home & Kitchen,Cookware & Dinnerware,Pigeon,970.17,1180.33
+PROD-0113,Pearson Eco Academic & Professional 717,Books & Stationery,Academic & Professional,Pearson,1816.99,2219.70
+PROD-0114,Kuber Industries Pro Storage & Organization 695,Home & Kitchen,Storage & Organization,Kuber Industries,803.54,1022.96
+PROD-0115,Sony Ergonomic Cameras & Accessorie 301,Electronics,Cameras & Accessories,Sony,23965.65,35920.31
+PROD-0116,Usha Prime Small Appliance 290,Home & Kitchen,Small Appliances,Usha,2014.87,3276.95
+PROD-0117,Nykaa Wireless Makeup 942,Beauty & Personal Care,Makeup,Nykaa,2426.58,3035.76
+PROD-0118,S Chand Lite Academic & Professional 992,Books & Stationery,Academic & Professional,S Chand,1028.11,1633.24
+PROD-0119,Tupperware Classic Storage & Organization 442,Home & Kitchen,Storage & Organization,Tupperware,1482.48,2194.35
+PROD-0120,Dove Ergonomic Haircare 280,Beauty & Personal Care,Haircare,Dove,849.32,1028.53
+PROD-0121,Wild Stone Plus Fragrance 711,Beauty & Personal Care,Fragrances,Wild Stone,2357.75,3089.19
+PROD-0122,Cello Prime Cookware & Dinnerware 730,Home & Kitchen,Cookware & Dinnerware,Cello,1939.52,2959.33
+PROD-0123,L'Oreal Dynamic Haircare 820,Beauty & Personal Care,Haircare,L'Oreal,316.09,412.32
+PROD-0124,Head & Shoulders Compact Haircare 324,Beauty & Personal Care,Haircare,Head & Shoulders,186.47,298.01
+PROD-0125,JBL Compact Audio & Headphone 839,Electronics,Audio & Headphones,JBL,10515.58,16653.04
+PROD-0126,Biotique Classic Haircare 663,Beauty & Personal Care,Haircare,Biotique,1381.69,1818.45
+PROD-0127,Kent Dynamic Small Appliance 909,Home & Kitchen,Small Appliances,Kent,936.68,1235.80
+PROD-0128,Peter England Dynamic Men's Casual Wear 684,Fashion & Apparel,Men's Casual Wear,Peter England,2727.14,3746.72
+PROD-0129,Lifelong Deluxe Gym & Fitness Equipment 884,Sports & Fitness,Gym & Fitness Equipment,Lifelong,7684.51,12345.37
+PROD-0130,Tresemme Smart Haircare 924,Beauty & Personal Care,Haircare,Tresemme,655.51,863.24
+PROD-0131,Bloomsbury Pro Fiction & Non-Fiction 625,Books & Stationery,Fiction & Non-Fiction,Bloomsbury,298.23,367.23
+PROD-0132,Hawkins Ultra Cookware & Dinnerware 104,Home & Kitchen,Cookware & Dinnerware,Hawkins,1194.50,1761.96
+PROD-0133,Sennheiser Smart Audio & Headphone 790,Electronics,Audio & Headphones,Sennheiser,11695.01,15834.92
+PROD-0134,Home Centre Classic Home Decor 346,Home & Kitchen,Home Decor,Home Centre,2057.77,2562.44
+PROD-0135,Park Avenue Compact Fragrance 420,Beauty & Personal Care,Fragrances,Park Avenue,1186.44,1661.79
+PROD-0136,Biba Eco Women's Ethnic Wear 895,Fashion & Apparel,Women's Ethnic Wear,Biba,4397.88,6361.18
+PROD-0137,Arihant Max Academic & Professional 684,Books & Stationery,Academic & Professional,Arihant,1852.32,2320.61
+PROD-0138,Nikon Compact Cameras & Accessorie 191,Electronics,Cameras & Accessories,Nikon,15838.72,19300.86
+PROD-0139,D'Decor Pro Home Decor 306,Home & Kitchen,Home Decor,D'Decor,1341.05,2019.86
+PROD-0140,Samsung Wireless Smartwatches & Wearable 308,Electronics,Smartwatches & Wearables,Samsung,7387.83,10893.57
+PROD-0141,Bloomsbury Lite Fiction & Non-Fiction 660,Books & Stationery,Fiction & Non-Fiction,Bloomsbury,804.47,990.68
+PROD-0142,Kore Ergonomic Gym & Fitness Equipment 786,Sports & Fitness,Gym & Fitness Equipment,Kore,551.45,743.65
+PROD-0143,Allen Solly Ergonomic Men's Casual Wear 572,Fashion & Apparel,Men's Casual Wear,Allen Solly,3051.78,4464.61
+PROD-0144,Canon Classic Cameras & Accessorie 990,Electronics,Cameras & Accessories,Canon,15398.45,21548.86
+PROD-0145,SS Ultra Outdoor & Sports Gear 888,Sports & Fitness,Outdoor & Sports Gear,SS,3150.49,4842.72
+PROD-0146,Boldfit Deluxe Yoga & Wellne 533,Sports & Fitness,Yoga & Wellness,Boldfit,671.55,980.14
+PROD-0147,Rupa Compact Fiction & Non-Fiction 899,Books & Stationery,Fiction & Non-Fiction,Rupa,559.03,695.49
+PROD-0148,SS Premium Outdoor & Sports Gear 413,Sports & Fitness,Outdoor & Sports Gear,SS,3911.21,5717.23
+PROD-0149,Kore Eco Gym & Fitness Equipment 172,Sports & Fitness,Gym & Fitness Equipment,Kore,5640.15,7384.82
+PROD-0150,Cultsport Ultra Gym & Fitness Equipment 770,Sports & Fitness,Gym & Fitness Equipment,Cultsport,2229.20,3272.08
+PROD-0151,Head & Shoulders Plus Haircare 341,Beauty & Personal Care,Haircare,Head & Shoulders,798.96,1157.56
+PROD-0152,Samsung Eco Smartwatches & Wearable 325,Electronics,Smartwatches & Wearables,Samsung,6105.86,8479.48
+PROD-0153,Morphy Richards Pro Small Appliance 979,Home & Kitchen,Small Appliances,Morphy Richards,2429.71,3135.06
+PROD-0154,Yonex Eco Outdoor & Sports Gear 670,Sports & Fitness,Outdoor & Sports Gear,Yonex,2106.05,2757.59
+PROD-0155,Vivo Lite Smartphone 749,Electronics,Smartphones,Vivo,40785.46,65347.42
+PROD-0156,Arihant Compact Academic & Professional 663,Books & Stationery,Academic & Professional,Arihant,1576.00,2167.28
+PROD-0157,boAt Dynamic Audio & Headphone 114,Electronics,Audio & Headphones,boAt,12592.91,18508.93
+PROD-0158,Sugar Pro Makeup 237,Beauty & Personal Care,Makeup,Sugar,1051.33,1335.51
+PROD-0159,Cultsport Max Gym & Fitness Equipment 126,sports & fitness,Gym & Fitness Equipment,Cultsport,11516.92,14435.86
+PROD-0160,Prestige Eco Cookware & Dinnerware 755,Home & Kitchen,Cookware & Dinnerware,Prestige,2963.06,4098.57
+PROD-0161,Boldfit Plus Yoga & Wellne 937,Sports & Fitness,Yoga & Wellness,Boldfit,1637.08,2130.74
+PROD-0162,Fastrack Dynamic Watches & Accessorie 157,Fashion & Apparel,Watches & Accessories,Fastrack,9610.04,13227.27
+PROD-0163,Reynolds Wireless Office Stationery 818,Books & Stationery,Office Stationery,Reynolds,96.41,119.79
+PROD-0164,Nykaa Premium Makeup 220,Beauty & Personal Care,Makeup,Nykaa,2320.81,3189.13
+PROD-0165,W for Woman Deluxe Women's Ethnic Wear 690,Fashion & Apparel,Women's Ethnic Wear,W for Woman,4814.75,6309.50
+PROD-0166,Cello Ergonomic Storage & Organization 263,Home & Kitchen,Storage & Organization,Cello,231.12,378.01
+PROD-0167,Cultsport Compact Gym & Fitness Equipment 995,Sports & Fitness,Gym & Fitness Equipment,Cultsport,3182.70,4805.35
+PROD-0168,Lakme Dynamic Makeup 879,Beauty & Personal Care,Makeup,Lakme,1366.95,2032.62
+PROD-0169,Ajmal Deluxe Fragrance 656,Beauty & Personal Care,Fragrances,Ajmal,1432.60,1855.54
+PROD-0170,Spaces Essential Home Decor 840,Home & Kitchen,Home Decor,Spaces,262.62,320.04
+PROD-0171,Samsung Portable Smartwatches & Wearable 386,Electronics,Smartwatches & Wearables,Samsung,25355.43,30426.10
+PROD-0172,Morphy Richards Portable Small Appliance 615,Home & Kitchen,Small Appliances,Morphy Richards,5001.60,6475.42
+PROD-0173,Decathlon Pro Yoga & Wellne 968,Sports & Fitness,Yoga & Wellness,Decathlon,1595.86,1903.86
+PROD-0174,Minimalist Ergonomic Skincare 325,Beauty & Personal Care,Skincare,Minimalist,893.71,1365.60
+PROD-0175,TP-Link Lite Computer Accessorie 527,electronics,Computer Accessories,TP-Link,1127.39,1536.31
+PROD-0176,Reynolds Ultra Office Stationery 754,Books & Stationery,Office Stationery,Reynolds,524.85,652.09
+PROD-0177,American Tourister Premium Bags & Luggage 694,Fashion & Apparel,Bags & Luggage,American Tourister,5033.67,7516.83
+PROD-0178,Casio Eco Watches & Accessorie 431,Fashion & Apparel,Watches & Accessories,Casio,15834.27,19169.38
+PROD-0179,Milton Plus Storage & Organization 786,Home & Kitchen,Storage & Organization,Milton,321.88,472.13
+PROD-0180,Yonex Plus Outdoor & Sports Gear 328,Sports & Fitness,Outdoor & Sports Gear,Yonex,3806.62,6317.82
+PROD-0181,S Chand Max Academic & Professional 543,Books & Stationery,Academic & Professional,S Chand,1269.16,1597.86
+PROD-0182,Camlin Classic Office Stationery 236,Books & Stationery,Office Stationery,Camlin,434.67,594.11
+PROD-0183,Canon Max Cameras & Accessorie 661,Electronics,Cameras & Accessories,Canon,6458.38,9453.71
+PROD-0184,Samsung Compact Smartphone 721,Electronics,Smartphones,Samsung,34059.63,42707.33
+PROD-0185,Cosco Pro Outdoor & Sports Gear 422,Sports & Fitness,Outdoor & Sports Gear,Cosco,3742.46,4800.85
+PROD-0186,Nivea Dynamic Skincare 764,Beauty & Personal Care,Skincare,Nivea,2013.01,2411.94
+PROD-0187,Ajmal Wireless Fragrance 368,Beauty & Personal Care,Fragrances,Ajmal,2206.60,3665.55
+PROD-0188,Levis Compact Men's Casual Wear 266,Fashion & Apparel,Men's Casual Wear,Levis,408.93,565.78
+PROD-0189,Cultsport Portable Gym & Fitness Equipment 428,Sports & Fitness,Gym & Fitness Equipment,Cultsport,3729.61,4434.78
+PROD-0190,Story@Home Deluxe Home Decor 418,Home & Kitchen,Home Decor,Story@Home,517.77,860.32
+PROD-0191,Fossil Dynamic Watches & Accessorie 877,Fashion & Apparel,Watches & Accessories,Fossil,8367.55,9850.63
+PROD-0192,Strauss Ergonomic Yoga & Wellne 194,Sports & Fitness,Yoga & Wellness,Strauss,1709.11,2297.01
+PROD-0193,Hawkins Smart Cookware & Dinnerware 907,Home & Kitchen,Cookware & Dinnerware,Hawkins,5553.03,6952.10
+PROD-0194,D'Decor Premium Home Decor 596,Home & Kitchen,Home Decor,D'Decor,2065.81,2475.20
+PROD-0195,Aurelia Lite Women's Ethnic Wear 940,Fashion & Apparel,Women's Ethnic Wear,Aurelia,2169.26,3058.91
+PROD-0196,Fire-Boltt Prime Smartwatches & Wearable 760,Electronics,Smartwatches & Wearables,Fire-Boltt,5430.63,7300.99
+PROD-0197,Nike Classic Footwear 127,Fashion & Apparel,Footwear,Nike,6114.48,9274.21
+PROD-0198,S Chand Lite Academic & Professional 442,Books & Stationery,Academic & Professional,S Chand,1752.73,2392.26
+PROD-0199,Wildcraft Portable Bags & Luggage 305,Fashion & Apparel,Bags & Luggage,Wildcraft,1943.19,2555.59
+PROD-0200,Hawkins Essential Cookware & Dinnerware 823,Home & Kitchen,Cookware & Dinnerware,Hawkins,2793.26,4417.45
+PROD-0201,Classmate Lite Office Stationery 838,Books & Stationery,Office Stationery,Classmate,199.46,306.43
+PROD-0202,Biba Lite Women's Ethnic Wear 372,Fashion & Apparel,Women's Ethnic Wear,Biba,1703.10,2180.31
+PROD-0203,Pearson Classic Academic & Professional 601,Books & Stationery,Academic & Professional,Pearson,923.84,1406.09
+PROD-0204,Strauss Prime Yoga & Wellne 842,Sports & Fitness,Yoga & Wellness,Strauss,306.49,449.90
+PROD-0205,Cockatoo Pro Gym & Fitness Equipment 412,Sports & Fitness,Gym & Fitness Equipment,Cockatoo,3562.04,4586.92
+PROD-0206,Borosil Essential Cookware & Dinnerware 627,Home & Kitchen,Cookware & Dinnerware,Borosil,4128.48,6298.94
+PROD-0207,Nivia Lite Yoga & Wellne 922,Sports & Fitness,Yoga & Wellness,Nivia,1278.96,1968.55
+PROD-0208,Prestige Premium Cookware & Dinnerware 623,Home & Kitchen,Cookware & Dinnerware,Prestige,2154.83,2638.39
+PROD-0209,Scholastic Eco Fiction & Non-Fiction 972,Books & Stationery,Fiction & Non-Fiction,Scholastic,733.97,888.50
+PROD-0210,Nike Eco Footwear 160,Fashion & Apparel,Footwear,Nike,5649.27,8491.50
+PROD-0211,Classmate Essential Office Stationery 328,Books & Stationery,Office Stationery,Classmate,185.67,299.67
+PROD-0212,Cockatoo Pro Gym & Fitness Equipment 183,Sports & Fitness,Gym & Fitness Equipment,Cockatoo,7362.51,9607.47
+PROD-0213,S Chand Portable Academic & Professional 666,Books & Stationery,Academic & Professional,S Chand,862.59,1108.64
+PROD-0214,Minimalist Pro Skincare 527,Beauty & Personal Care,Skincare,Minimalist,415.92,576.50
+PROD-0215,Cello Ergonomic Cookware & Dinnerware 543,Home & Kitchen,Cookware & Dinnerware,Cello,1769.21,2561.03
+PROD-0216,Head & Shoulders Classic Haircare 219,Beauty & Personal Care,Haircare,Head & Shoulders,1161.44,1472.62
+PROD-0217,Apple Smart Smartphone 362,Electronics,Smartphones,Apple,63308.38,83768.29
+PROD-0218,Strauss Classic Yoga & Wellne 939,Sports & Fitness,Yoga & Wellness,Strauss,983.94,1538.52
+PROD-0219,Nivia Deluxe Outdoor & Sports Gear 378,Sports & Fitness,Outdoor & Sports Gear,Nivia,3211.02,4795.20
+PROD-0220,Adidas Dynamic Footwear 962,Fashion & Apparel,Footwear,Adidas,1236.76,1978.24
+PROD-0221,Bajaj Dynamic Small Appliance 956,Home&Kitchen,Small Appliances,Bajaj,4220.91,5327.64
+PROD-0222,Cello Lite Storage & Organization 993,Home & Kitchen,Storage & Organization,Cello,779.70,992.80
+PROD-0223,Ajmal Max Fragrance 917,Beauty & Personal Care,Fragrances,Ajmal,1036.66,1345.53
+PROD-0224,Decathlon Ergonomic Outdoor & Sports Gear 405,Sports & Fitness,Outdoor & Sports Gear,Decathlon,1818.35,2868.73
+PROD-0225,Sony Max Audio & Headphone 587,Electronics,Audio & Headphones,Sony,13725.78,17675.03
+PROD-0226,Apple Essential Laptop 448,Electronics,Laptops,Apple,46380.01,58317.43
+PROD-0227,Titan Deluxe Watches & Accessorie 357,Fashion & Apparel,Watches & Accessories,Titan,13659.30,16880.16
+PROD-0228,SanDisk Prime Computer Accessorie 793,Electronics,Computer Accessories,SanDisk,1407.85,2130.90
+PROD-0229,Aurelia Classic Women's Ethnic Wear 144,Fashion & Apparel,Women's Ethnic Wear,Aurelia,2175.03,3499.65
+PROD-0230,Minimalist Pro Skincare 976,Beauty & Personal Care,Skincare,Minimalist,961.17,1187.07
+PROD-0231,Decathlon Essential Outdoor & Sports Gear 566,Sports & Fitness,Outdoor & Sports Gear,Decathlon,1065.41,1743.75
+PROD-0232,Boldfit Dynamic Yoga & Wellne 474,Sports & Fitness,Yoga & Wellness,Boldfit,669.08,1083.03
+PROD-0233,Tresemme Max Haircare 640,Beauty & Personal Care,Haircare,Tresemme,783.43,1205.33
+PROD-0234,Logitech Prime Computer Accessorie 454,Electronics,Computer Accessories,Logitech,4932.24,6956.42
+PROD-0235,Classmate Prime Office Stationery 225,Books & Stationery,Office Stationery,Classmate,598.05,919.73
+PROD-0236,Lifelong Eco Gym & Fitness Equipment 392,Sports & Fitness,Gym & Fitness Equipment,Lifelong,1692.46,2455.09
+PROD-0237,Camlin Plus Office Stationery 292,Books & Stationery,Office Stationery,Camlin,663.88,828.68
+PROD-0238,Scholastic Dynamic Fiction & Non-Fiction 230,Books & Stationery,Fiction & Non-Fiction,Scholastic,693.98,886.99
+PROD-0239,HarperCollins Compact Fiction & Non-Fiction 251,Books & Stationery,Fiction & Non-Fiction,HarperCollins,403.49,503.73
+PROD-0240,Realme Max Smartphone 797,Electronics,Smartphones,Realme,45303.64,68717.15
+PROD-0241,W for Woman Eco Women's Ethnic Wear 103,Fashion & Apparel,Women's Ethnic Wear,W for Woman,3322.59,4842.25
+PROD-0242,Adidas Essential Footwear 614,Fashion & Apparel,Footwear,Adidas,2012.02,2846.70
+PROD-0243,Zara Deluxe Men's Casual Wear 607,Fashion & Apparel,Men's Casual Wear,Zara,2128.56,2976.69
+PROD-0244,Apple Compact Smartphone 971,Electronics,Smartphones,Apple,10330.55,17140.90
+PROD-0245,Biotique Compact Haircare 767,Beauty & Personal Care,Haircare,Biotique,999.37,1240.10
+PROD-0246,Cosco Deluxe Outdoor & Sports Gear 246,Sports & Fitness,Outdoor & Sports Gear,Cosco,4129.34,5776.18
+PROD-0247,Nivia Prime Yoga & Wellne 690,Sports & Fitness,Yoga & Wellness,Nivia,805.93,1084.05
+PROD-0248,Canon Pro Cameras & Accessorie 481,Electronics,Cameras & Accessories,Canon,15111.76,24911.02
+PROD-0249,Mamaearth Classic Skincare 327,Beauty & Personal Care,Skincare,Mamaearth,344.83,422.80
+PROD-0250,Samsung Wireless Smartphone 495,Electronics,Smartphones,Samsung,52025.70,78541.25
+PROD-0251,VIP Eco Bags & Luggage 661,Fashion & Apparel,Bags & Luggage,VIP,2008.16,3087.06
+PROD-0252,Zebronics Smart Computer Accessorie 921,Electronics,Computer Accessories,Zebronics,5949.20,8214.06
+PROD-0253,Dell Premium Laptop 706,Electronics,Laptops,Dell,90081.82,125810.60
+PROD-0254,Biotique Lite Haircare 195,Beauty & Personal Care,Haircare,Biotique,268.74,392.86
+PROD-0255,Levis Classic Men's Casual Wear 489,Fashion & Apparel,Men's Casual Wear,Levis,821.62,1110.54
+PROD-0256,Ajmal Premium Fragrance 792,Beauty & Personal Care,Fragrances,Ajmal,991.11,1563.12
+PROD-0257,Cello Smart Storage & Organization 606,Home & Kitchen,Storage & Organization,Cello,810.10,1251.97
+PROD-0258,D'Decor Pro Home Decor 311,Home & Kitchen,Home Decor,D'Decor,1673.00,2107.92
+PROD-0259,Philips Dynamic Small Appliance 263,Home & Kitchen,Small Appliances,Philips,10106.80,12857.04
+PROD-0260,HarperCollins Portable Fiction & Non-Fiction 814,Books & Stationery,Fiction & Non-Fiction,HarperCollins,606.20,729.02
+PROD-0261,JBL Plus Audio & Headphone 270,Electronics,Audio & Headphones,JBL,11248.56,14487.38
+PROD-0262,Cello Classic Storage & Organization 475,Home & Kitchen,Storage & Organization,Cello,743.52,1008.13
+PROD-0263,Nivea Ergonomic Skincare 140,Beauty & Personal Care,Skincare,Nivea,1442.19,1796.59
+PROD-0264,Boldfit Max Yoga & Wellne 211,Sports & Fitness,Yoga & Wellness,Boldfit,1016.77,1241.04
+PROD-0265,Nivia Premium Outdoor & Sports Gear 194,Sports & Fitness,Outdoor & Sports Gear,Nivia,655.50,986.52
+PROD-0266,Morphy Richards Ultra Small Appliance 195,Home & Kitchen,Small Appliances,Morphy Richards,3517.62,5166.50
+PROD-0267,Minimalist Prime Skincare 525,Beauty & Personal Care,Skincare,Minimalist,1792.72,2125.81
+PROD-0268,Nivia Deluxe Outdoor & Sports Gear 614,Sports & Fitness,Outdoor & Sports Gear,Nivia,2840.97,4637.54
+PROD-0269,Faber-Castell Deluxe Office Stationery 883,Books & Stationery,Office Stationery,Faber-Castell,459.60,650.64
+PROD-0270,Morphy Richards Compact Small Appliance 265,Home & Kitchen,Small Appliances,Morphy Richards,5905.54,8583.56
+PROD-0271,Kent Prime Small Appliance 271,Home & Kitchen,Small Appliances,Kent,8118.46,10566.15
+PROD-0272,Fogg Dynamic Fragrance 635,Beauty & Personal Care,Fragrances,Fogg,2198.21,3480.94
+PROD-0273,Puma Pro Footwear 877,fashion & apparel,Footwear,Puma,4145.75,5407.88
+PROD-0274,Nykaa Smart Makeup 482,Beauty & Personal Care,Makeup,Nykaa,355.26,556.42
+PROD-0275,Rupa Portable Fiction & Non-Fiction 593,Books & Stationery,Fiction & Non-Fiction,Rupa,186.10,277.13
+PROD-0276,Wild Stone Wireless Fragrance 549,beauty & personal care,Fragrances,Wild Stone,3061.22,3623.04
+PROD-0277,Wildcraft Ergonomic Bags & Luggage 295,Fashion & Apparel,Bags & Luggage,Wildcraft,2258.11,3476.16
+PROD-0278,Neutrogena Wireless Skincare 934,Beauty & Personal Care,Skincare,Neutrogena,436.66,615.60
+PROD-0279,Classmate Max Office Stationery 395,Books & Stationery,Office Stationery,Classmate,283.99,379.59
+PROD-0280,Head & Shoulders Compact Haircare 172,Beauty & Personal Care,Haircare,Head & Shoulders,1036.40,1300.10
+PROD-0281,Amazfit Eco Smartwatches & Wearable 257,Electronics,Smartwatches & Wearables,Amazfit,16554.76,25197.69
+PROD-0282,Prestige Max Cookware & Dinnerware 567,Home & Kitchen,Cookware & Dinnerware,Prestige,793.66,988.86
+PROD-0283,Pearson Dynamic Academic & Professional 203,Books & Stationery,Academic & Professional,Pearson,1092.72,1462.86
+PROD-0284,Lakme Essential Makeup 321,Beauty & Personal Care,Makeup,Lakme,2803.25,3403.63
+PROD-0285,Fossil Premium Watches & Accessorie 602,Fashion & Apparel,Watches & Accessories,Fossil,4254.48,6880.03
+PROD-0286,Colorbar Compact Makeup 152,Beauty & Personal Care,Makeup,Colorbar,138.49,204.34
+PROD-0287,Sparx Ergonomic Footwear 490,fashion & apparel,Footwear,Sparx,6315.69,7589.49
+PROD-0288,Realme Plus Smartphone 905,electronics,Smartphones,Realme,20609.12,27980.30
+PROD-0289,Samsung Ultra Smartphone 253,Electronics,Smartphones,Samsung,56793.34,69523.18
+PROD-0290,Cultsport Pro Gym & Fitness Equipment 426,Sports & Fitness,Gym & Fitness Equipment,Cultsport,1253.12,1888.08
+PROD-0291,Canon Ergonomic Cameras & Accessorie 679,Electronics,Cameras & Accessories,Canon,14295.99,18261.52
+PROD-0292,Colorbar Prime Makeup 588,Beauty & Personal Care,Makeup,Colorbar,2504.45,2981.19
+PROD-0293,Prestige Portable Cookware & Dinnerware 334,Home & Kitchen,Cookware & Dinnerware,Prestige,4796.35,6752.19
+PROD-0294,Decathlon Classic Yoga & Wellne 704,Sports & Fitness,Yoga & Wellness,Decathlon,1707.07,2360.17
+PROD-0295,Levis Essential Men's Casual Wear 120,Fashion & Apparel,Men's Casual Wear,Levis,3219.35,3969.52
+PROD-0296,Decathlon Plus Yoga & Wellne 136,Sports & Fitness,Yoga & Wellness,Decathlon,1641.61,2437.53
+PROD-0297,Scholastic Classic Fiction & Non-Fiction 433,Books & Stationery,Fiction & Non-Fiction,Scholastic,875.28,1116.21
+PROD-0298,Ajmal Plus Fragrance 102,Beauty & Personal Care,Fragrances,Ajmal,3176.72,3934.79
+PROD-0299,Fastrack Eco Watches & Accessorie 483,Fashion & Apparel,Watches & Accessories,Fastrack,3619.92,4408.31
+PROD-0300,Nivia Lite Yoga & Wellne 964,sports & fitness,Yoga & Wellness,Nivia,1449.66,1808.85
+PROD-0301,Fire-Boltt Wireless Smartwatches & Wearable 730,Electronics,Smartwatches & Wearables,Fire-Boltt,23154.52,28325.81
+PROD-0302,Colorbar Dynamic Makeup 386,Beauty & Personal Care,Makeup,Colorbar,762.74,1212.83
+PROD-0303,Lifelong Wireless Gym & Fitness Equipment 729,Sports & Fitness,Gym & Fitness Equipment,Lifelong,864.39,1394.83
+PROD-0304,Allen Solly Ergonomic Men's Casual Wear 527,Fashion & Apparel,Men's Casual Wear,Allen Solly,1523.12,2064.63
+PROD-0305,Minimalist Premium Skincare 911,Beauty & Personal Care,Skincare,Minimalist,1166.97,1829.83
+PROD-0306,Cosco Pro Outdoor & Sports Gear 363,Sports & Fitness,Outdoor & Sports Gear,Cosco,4081.67,5615.86
+PROD-0307,Decathlon Plus Yoga & Wellne 753,Sports & Fitness,Yoga & Wellness,Decathlon,1100.25,1403.69
+PROD-0308,Maybelline Eco Makeup 804,Beauty & Personal Care,Makeup,Maybelline,1998.43,2889.24
+PROD-0309,Timex Wireless Watches & Accessorie 750,Fashion & Apparel,Watches & Accessories,Timex,12237.47,17003.12
+PROD-0310,Aurelia Ergonomic Women's Ethnic Wear 536,Fashion & Apparel,Women's Ethnic Wear,Aurelia,5305.63,6752.44
+PROD-0311,Fossil Compact Watches & Accessorie 538,Fashion & Apparel,Watches & Accessories,Fossil,10763.21,14082.27
+PROD-0312,Penguin Classic Fiction & Non-Fiction 758,Books & Stationery,Fiction & Non-Fiction,Penguin,239.56,309.14
+PROD-0313,Decathlon Wireless Yoga & Wellne 667,Sports & Fitness,Yoga & Wellness,Decathlon,1998.93,2477.14
+PROD-0314,Adidas Eco Footwear 323,Fashion & Apparel,Footwear,Adidas,2893.74,3880.62
+PROD-0315,SS Deluxe Outdoor & Sports Gear 888,Sports & Fitness,Outdoor & Sports Gear,SS,2705.10,3569.43
+PROD-0316,HarperCollins Ultra Fiction & Non-Fiction 215,Books & Stationery,Fiction & Non-Fiction,HarperCollins,272.67,421.02
+PROD-0317,Decathlon Dynamic Gym & Fitness Equipment 593,Sports & Fitness,Gym & Fitness Equipment,Decathlon,12027.62,14575.83
+PROD-0318,Bose Prime Audio & Headphone 210,Electronics,Audio & Headphones,Bose,7864.96,12278.10
+PROD-0319,Boldfit Max Yoga & Wellne 215,Sports & Fitness,Yoga & Wellness,Boldfit,798.24,1087.02
+PROD-0320,Canon Ergonomic Cameras & Accessorie 306,Electronics,Cameras & Accessories,Canon,56494.77,76563.85
+PROD-0321,L'Oreal Deluxe Haircare 165,Beauty & Personal Care,Haircare,L'Oreal,133.12,216.33
+PROD-0322,Zebronics Smart Computer Accessorie 401,Electronics,Computer Accessories,Zebronics,1868.44,2221.35
+PROD-0323,Seagate Plus Computer Accessorie 506,Electronics,Computer Accessories,Seagate,4248.03,5221.98
+PROD-0324,Cultsport Premium Gym & Fitness Equipment 491,Sports & Fitness,Gym & Fitness Equipment,Cultsport,8025.96,13019.85
+PROD-0325,L'Oreal Max Haircare 416,Beauty & Personal Care,Haircare,L'Oreal,384.97,580.35
+PROD-0326,SS Max Outdoor & Sports Gear 382,Sports & Fitness,Outdoor & Sports Gear,SS,683.50,1072.38
+PROD-0327,Usha Eco Small Appliance 131,Home & Kitchen,Small Appliances,Usha,7184.95,10528.41
+PROD-0328,Sony Prime Audio & Headphone 851,Electronics,Audio & Headphones,Sony,2639.48,4231.90
+PROD-0329,Sugar Classic Makeup 807,Beauty & Personal Care,Makeup,Sugar,1389.64,1981.71
+PROD-0330,Noise Compact Audio & Headphone 772,Electronics,Audio & Headphones,Noise,7315.90,9278.62
+PROD-0331,Usha Essential Small Appliance 920,Home & Kitchen,Small Appliances,Usha,7476.88,10882.15
+PROD-0332,Decathlon Premium Outdoor & Sports Gear 291,Sports & Fitness,Outdoor & Sports Gear,Decathlon,5061.60,6505.36
+PROD-0333,Camlin Classic Office Stationery 225,Books & Stationery,Office Stationery,Camlin,97.14,118.20
+PROD-0334,Xiaomi Dynamic Smartphone 639,Electronics,Smartphones,Xiaomi,26818.65,34380.30
+PROD-0335,Rupa Dynamic Fiction & Non-Fiction 820,Books & Stationery,Fiction & Non-Fiction,Rupa,665.05,880.94
+PROD-0336,Tresemme Eco Haircare 680,Beauty & Personal Care,Haircare,Tresemme,585.33,741.21
+PROD-0337,SanDisk Deluxe Computer Accessorie 855,Electronics,Computer Accessories,SanDisk,2687.80,3354.85
+PROD-0338,Oswaal Wireless Academic & Professional 565,Books & Stationery,Academic & Professional,Oswaal,1567.56,2152.87
+PROD-0339,Morphy Richards Deluxe Small Appliance 643,Home & Kitchen,Small Appliances,Morphy Richards,7008.28,9631.71
+PROD-0340,Logitech Max Computer Accessorie 555,Electronics,Computer Accessories,Logitech,2438.99,3353.18
+PROD-0341,Fastrack Compact Watches & Accessorie 952,Fashion & Apparel,Watches & Accessories,Fastrack,9427.64,11698.12
+PROD-0342,Decathlon Eco Yoga & Wellne 666,Sports & Fitness,Yoga & Wellness,Decathlon,990.51,1389.04
+PROD-0343,Sparx Wireless Footwear 456,Fashion & Apparel,Footwear,Sparx,6159.55,9021.84
+PROD-0344,JBL Premium Audio & Headphone 438,Electronics,Audio & Headphones,JBL,5700.71,8513.55
+PROD-0345,Philips Lite Small Appliance 540,Home & Kitchen,Small Appliances,Philips,1613.44,1988.35
+PROD-0346,Nivia Compact Yoga & Wellne 256,Sports & Fitness,Yoga & Wellness,Nivia,1292.38,1765.61
+PROD-0347,Lakme Pro Makeup 809,Beauty & Personal Care,Makeup,Lakme,1361.84,2145.75
+PROD-0348,Nykaa Lite Makeup 800,Beauty & Personal Care,Makeup,Nykaa,2681.60,3278.67
+PROD-0349,S Chand Plus Academic & Professional 678,Books & Stationery,Academic & Professional,S Chand,1704.86,2193.67
+PROD-0350,FabIndia Max Women's Ethnic Wear 189,Fashion & Apparel,Women's Ethnic Wear,FabIndia,1793.42,2714.00
+PROD-0351,Apple Classic Laptop 201,Electronics,Laptops,Apple,67817.53,90218.28
+PROD-0352,Bloomsbury Eco Fiction & Non-Fiction 273,Books & Stationery,Fiction & Non-Fiction,Bloomsbury,343.22,452.99
+PROD-0353,Libas Max Women's Ethnic Wear 537,Fashion & Apparel,Women's Ethnic Wear,Libas,4396.24,5859.66
+PROD-0354,Head & Shoulders Prime Haircare 548,Beauty & Personal Care,Haircare,Head & Shoulders,195.48,286.43
+PROD-0355,Solimo Ultra Home Decor 104,Home & Kitchen,Home Decor,Solimo,1927.40,2480.77
+PROD-0356,Colorbar Compact Makeup 224,Beauty & Personal Care,Makeup,Colorbar,1815.93,2338.23
+PROD-0357,Borosil Wireless Cookware & Dinnerware 199,Home & Kitchen,Cookware & Dinnerware,Borosil,2759.01,3449.45
+PROD-0358,Fastrack Pro Watches & Accessorie 440,Fashion & Apparel,Watches & Accessories,Fastrack,7371.31,9677.41
+PROD-0359,Plum Pro Skincare 291,Beauty & Personal Care,Skincare,Plum,1331.28,2101.77
+PROD-0360,Colorbar Pro Makeup 495,Beauty & Personal Care,Makeup,Colorbar,1430.18,2098.41
+PROD-0361,Bloomsbury Max Fiction & Non-Fiction 148,Books & Stationery,Fiction & Non-Fiction,Bloomsbury,460.67,661.95
+PROD-0362,HarperCollins Ergonomic Fiction & Non-Fiction 881,Books & Stationery,Fiction & Non-Fiction,HarperCollins,925.32,1274.74
+PROD-0363,Hawkins Smart Cookware & Dinnerware 114,Home & Kitchen,Cookware & Dinnerware,Hawkins,3538.49,5524.22
+PROD-0364,Morphy Richards Ergonomic Small Appliance 151,Home & Kitchen,Small Appliances,Morphy Richards,682.72,1084.48
+PROD-0365,GoPro Lite Cameras & Accessorie 496,Electronics,Cameras & Accessories,GoPro,39066.76,54470.51
+PROD-0366,Kangaro Classic Office Stationery 588,Books & Stationery,Office Stationery,Kangaro,142.19,172.10
+PROD-0367,Cultsport Essential Gym & Fitness Equipment 996,Sports & Fitness,Gym & Fitness Equipment,Cultsport,7644.71,9256.01
+PROD-0368,Lifelong Deluxe Gym & Fitness Equipment 567,Sports & Fitness,Gym & Fitness Equipment,Lifelong,5599.62,6603.25
+PROD-0369,Sugar Classic Makeup 229,Beauty & Personal Care,Makeup,Sugar,1204.21,1556.94
+PROD-0370,Kangaro Eco Office Stationery 272,Books & Stationery,Office Stationery,Kangaro,347.98,558.33
+PROD-0371,Fogg Essential Fragrance 600,Beauty & Personal Care,Fragrances,Fogg,800.38,1002.43
+PROD-0372,Ajmal Eco Fragrance 218,Beauty & Personal Care,Fragrances,Ajmal,934.95,1146.34
+PROD-0373,McGraw Hill Deluxe Academic & Professional 450,Books & Stationery,Academic & Professional,McGraw Hill,1013.33,1656.07
+PROD-0374,Nikon Plus Cameras & Accessorie 547,Electronics,Cameras & Accessories,Nikon,48017.44,64536.51
+PROD-0375,American Tourister Dynamic Bags & Luggage 273,Fashion & Apparel,Bags & Luggage,American Tourister,3091.02,4696.29
+PROD-0376,Head & Shoulders Max Haircare 989,Beauty & Personal Care,Haircare,Head & Shoulders,884.15,1440.61
+PROD-0377,Hawkins Wireless Cookware & Dinnerware 390,Home & Kitchen,Cookware & Dinnerware,Hawkins,2321.12,3456.11
+PROD-0378,Faber-Castell Plus Office Stationery 556,Books & Stationery,Office Stationery,Faber-Castell,245.84,370.37
+PROD-0379,S Chand Classic Academic & Professional 217,Books & Stationery,Academic & Professional,S Chand,899.38,1432.62
+PROD-0380,Yonex Lite Outdoor & Sports Gear 876,Sports & Fitness,Outdoor & Sports Gear,Yonex,916.56,1194.19
+PROD-0381,Sugar Pro Makeup 897,Beauty & Personal Care,Makeup,Sugar,1080.70,1358.49
+PROD-0382,Cello Pro Storage & Organization 658,Home & Kitchen,Storage & Organization,Cello,1620.39,2171.95
+PROD-0383,Head & Shoulders Essential Haircare 908,Beauty & Personal Care,Haircare,Head & Shoulders,449.32,615.36
+PROD-0384,Lenovo Eco Laptop 756,Electronics,Laptops,Lenovo,80388.52,125403.18
+PROD-0385,Nike Ultra Footwear 534,Fashion & Apparel,Footwear,Nike,2988.53,4064.26
+PROD-0386,Faber-Castell Portable Office Stationery 959,Books & Stationery,Office Stationery,Faber-Castell,329.98,443.20
+PROD-0387,Samsung Pro Smartwatches & Wearable 987,Electronics,Smartwatches & Wearables,Samsung,6467.93,9262.67
+PROD-0388,Oswaal Smart Academic & Professional 418,Books & Stationery,Academic & Professional,Oswaal,1819.75,2162.17
+PROD-0389,Boldfit Essential Yoga & Wellne 224,Sports & Fitness,Yoga & Wellness,Boldfit,1284.46,1947.56
+PROD-0390,Apple Smart Smartphone 136,Electronics,Smartphones,Apple,46548.54,59025.13
+PROD-0391,Plum Wireless Skincare 803,Beauty & Personal Care,Skincare,Plum,1532.62,1877.75
+PROD-0392,Logitech Portable Computer Accessorie 506,Electronics,Computer Accessories,Logitech,2331.28,3731.74
+PROD-0393,Nivia Prime Yoga & Wellne 909,Sports & Fitness,Yoga & Wellness,Nivia,950.80,1417.06
+PROD-0394,Nivia Deluxe Outdoor & Sports Gear 974,Sports & Fitness,Outdoor & Sports Gear,Nivia,2478.33,3677.79
+PROD-0395,Kuber Industries Max Storage & Organization 201,Home & Kitchen,Storage & Organization,Kuber Industries,712.46,1017.36
+PROD-0396,Milton Pro Storage & Organization 484,Home & Kitchen,Storage & Organization,Milton,1151.31,1847.94
+PROD-0397,Camlin Lite Office Stationery 121,Books & Stationery,Office Stationery,Camlin,401.62,584.02
+PROD-0398,Aurelia Prime Women's Ethnic Wear 507,Fashion & Apparel,Women's Ethnic Wear,Aurelia,2016.65,3171.64
+PROD-0399,Decathlon Compact Outdoor & Sports Gear 249,Sports & Fitness,Outdoor & Sports Gear,Decathlon,370.19,466.97
+PROD-0400,Hawkins Pro Cookware & Dinnerware 999,Home & Kitchen,Cookware & Dinnerware,Hawkins,2287.91,2807.09
+PROD-0401,Peter England Portable Men's Casual Wear 482,Fashion & Apparel,Men's Casual Wear,Peter England,2326.27,3874.62
+PROD-0402,Decathlon Essential Yoga & Wellne 547,Sports & Fitness,Yoga & Wellness,Decathlon,279.35,415.70
+PROD-0403,Penguin Smart Fiction & Non-Fiction 905,Books & Stationery,Fiction & Non-Fiction,Penguin,879.38,1271.06
+PROD-0404,Strauss Compact Yoga & Wellne 891,Sports & Fitness,Yoga & Wellness,Strauss,717.57,997.15
+PROD-0405,Acer Dynamic Laptop 521,Electronics,Laptops,Acer,70532.97,86872.33
+PROD-0406,Adidas Plus Footwear 513,Fashion & Apparel,Footwear,Adidas,4606.27,7654.81
+PROD-0407,Bose Wireless Audio & Headphone 781,Electronics,Audio & Headphones,Bose,12095.74,17447.45
+PROD-0408,Kangaro Deluxe Office Stationery 350,Books & Stationery,Office Stationery,Kangaro,817.46,980.87
+PROD-0409,Sony Pro Cameras & Accessorie 419,Electronics,Cameras & Accessories,Sony,3906.30,5960.88
+PROD-0410,Pearson Wireless Academic & Professional 514,Books & Stationery,Academic & Professional,Pearson,1507.86,1875.06
+PROD-0411,FabIndia Wireless Women's Ethnic Wear 406,Fashion & Apparel,Women's Ethnic Wear,FabIndia,4752.54,5847.67
+PROD-0412,Nivea Essential Skincare 992,Beauty & Personal Care,Skincare,Nivea,1699.44,2099.66
+PROD-0413,Wild Stone Premium Fragrance 200,Beauty & Personal Care,Fragrances,Wild Stone,313.56,380.49
+PROD-0414,Kore Plus Gym & Fitness Equipment 188,Sports & Fitness,Gym & Fitness Equipment,Kore,8947.75,13591.32
+PROD-0415,Lakme Max Makeup 330,Beauty & Personal Care,Makeup,Lakme,456.70,673.45
+PROD-0416,Milton Portable Storage & Organization 815,Home & Kitchen,Storage & Organization,Milton,1384.71,2001.85
+PROD-0417,Titan Smart Watches & Accessorie 459,Fashion & Apparel,Watches & Accessories,Titan,6147.54,10199.48
+PROD-0418,S Chand Portable Academic & Professional 266,Books & Stationery,Academic & Professional,S Chand,1323.89,2137.96
+PROD-0419,Oswaal Lite Academic & Professional 792,Books & Stationery,Academic & Professional,Oswaal,1647.87,2244.37
+PROD-0420,Cultsport Max Gym & Fitness Equipment 604,sports & fitness,Gym & Fitness Equipment,Cultsport,3988.62,6004.42
+PROD-0421,Mamaearth Classic Skincare 275,Beauty & Personal Care,Skincare,Mamaearth,1189.98,1686.37
+PROD-0422,Home Centre Premium Home Decor 553,Home&Kitchen,Home Decor,Home Centre,1707.57,2676.13
+PROD-0423,Asus Essential Laptop 612,Electronics,Laptops,Asus,88202.62,105002.73
+PROD-0424,Ajmal Compact Fragrance 855,Beauty & Personal Care,Fragrances,Ajmal,1704.42,2487.01
+PROD-0425,Camlin Prime Office Stationery 598,Books & Stationery,Office Stationery,Camlin,507.98,726.26
+PROD-0426,Skybags Premium Bags & Luggage 487,Fashion & Apparel,Bags & Luggage,Skybags,3318.66,5377.56
+PROD-0427,Bloomsbury Deluxe Fiction & Non-Fiction 481,Books & Stationery,Fiction & Non-Fiction,Bloomsbury,842.64,1266.12
+PROD-0428,Spaces Ergonomic Home Decor 432,Home & Kitchen,Home Decor,Spaces,921.09,1306.51
+PROD-0429,Bajaj Prime Small Appliance 214,Home & Kitchen,Small Appliances,Bajaj,2980.97,3669.00
+PROD-0430,boAt Classic Audio & Headphone 267,Electronics,Audio & Headphones,boAt,6418.62,8297.91
+PROD-0431,Scholastic Smart Fiction & Non-Fiction 958,Books & Stationery,Fiction & Non-Fiction,Scholastic,905.68,1195.56
+PROD-0432,Roadster Classic Men's Casual Wear 775,Fashion & Apparel,Men's Casual Wear,Roadster,3222.22,4327.87
+PROD-0433,Colorbar Ultra Makeup 306,Beauty & Personal Care,Makeup,Colorbar,2787.54,3433.16
+PROD-0434,Mamaearth Pro Skincare 247,Beauty & Personal Care,Skincare,Mamaearth,564.57,785.66
+PROD-0435,Fogg Dynamic Fragrance 770,Beauty & Personal Care,Fragrances,Fogg,1717.92,2452.26
+PROD-0436,Cockatoo Wireless Gym & Fitness Equipment 351,Sports & Fitness,Gym & Fitness Equipment,Cockatoo,5236.29,7828.35
+PROD-0437,Yonex Ergonomic Outdoor & Sports Gear 634,Sports & Fitness,Outdoor & Sports Gear,Yonex,3022.59,4211.67
+PROD-0438,Head & Shoulders Portable Haircare 651,Beauty & Personal Care,Haircare,Head & Shoulders,197.20,328.37
+PROD-0439,Nike Essential Footwear 927,Fashion & Apparel,Footwear,Nike,5860.42,8381.64
+PROD-0440,Lakme Deluxe Makeup 236,Beauty & Personal Care,Makeup,Lakme,402.13,575.22
+PROD-0441,Milton Wireless Storage & Organization 313,Home & Kitchen,Storage & Organization,Milton,2256.98,2800.66
+PROD-0442,Pearson Ergonomic Academic & Professional 574,Books & Stationery,Academic & Professional,Pearson,427.34,637.73
+PROD-0443,American Tourister Pro Bags & Luggage 560,Fashion & Apparel,Bags & Luggage,American Tourister,3070.15,4172.69
+PROD-0444,Nivia Eco Yoga & Wellne 818,Sports & Fitness,Yoga & Wellness,Nivia,1348.91,1622.86
+PROD-0445,Bose Dynamic Audio & Headphone 371,Electronics,Audio & Headphones,Bose,12526.05,17285.52
+PROD-0446,FabIndia Deluxe Women's Ethnic Wear 320,Fashion & Apparel,Women's Ethnic Wear,FabIndia,3945.65,5059.55
+PROD-0447,Kent Lite Small Appliance 156,Home & Kitchen,Small Appliances,Kent,7508.46,9509.23
+PROD-0448,Lakme Ergonomic Makeup 458,Beauty & Personal Care,Makeup,Lakme,399.19,557.63
+PROD-0449,Nivia Max Yoga & Wellne 316,Sports & Fitness,Yoga & Wellness,Nivia,472.35,609.71
+PROD-0450,Biotique Dynamic Haircare 512,Beauty & Personal Care,Haircare,Biotique,1143.93,1633.84
+PROD-0451,Fogg Ultra Fragrance 576,Beauty & Personal Care,Fragrances,Fogg,477.89,773.52
+PROD-0452,Nivia Prime Outdoor & Sports Gear 893,Sports & Fitness,Outdoor & Sports Gear,Nivia,5218.96,6154.96
+PROD-0453,Nivia Premium Yoga & Wellne 902,Sports & Fitness,Yoga & Wellness,Nivia,1435.36,1833.00
+PROD-0454,Rupa Max Fiction & Non-Fiction 992,Books & Stationery,Fiction & Non-Fiction,Rupa,415.52,493.01
+PROD-0455,Sparx Essential Footwear 483,Fashion & Apparel,Footwear,Sparx,2029.93,3167.24
+PROD-0456,Ajmal Ergonomic Fragrance 202,Beauty & Personal Care,Fragrances,Ajmal,2135.95,2933.31
+PROD-0457,Oswaal Classic Academic & Professional 253,Books & Stationery,Academic & Professional,Oswaal,440.86,652.55
+PROD-0458,Classmate Plus Office Stationery 347,Books & Stationery,Office Stationery,Classmate,262.75,312.25
+PROD-0459,Fogg Essential Fragrance 962,Beauty & Personal Care,Fragrances,Fogg,1151.02,1822.03
+PROD-0460,S Chand Eco Academic & Professional 976,Books & Stationery,Academic & Professional,S Chand,1244.98,1481.55
+PROD-0461,VIP Ultra Bags & Luggage 219,Fashion & Apparel,Bags & Luggage,VIP,6083.83,8437.23
+PROD-0462,Apple Ultra Smartwatches & Wearable 155,Electronics,Smartwatches & Wearables,Apple,1499.68,2151.52
+PROD-0463,JBL Prime Audio & Headphone 454,Electronics,Audio & Headphones,JBL,14048.64,17665.93
+PROD-0464,Adidas Plus Footwear 464,Fashion & Apparel,Footwear,Adidas,7248.53,9471.24
+PROD-0465,Home Centre Max Home Decor 294,Home & Kitchen,Home Decor,Home Centre,2115.51,3221.94
+PROD-0466,Nykaa Wireless Makeup 313,Beauty & Personal Care,Makeup,Nykaa,2603.22,3293.62
+PROD-0467,Cello Ultra Cookware & Dinnerware 457,Home & Kitchen,Cookware & Dinnerware,Cello,4094.64,6007.86
+PROD-0468,Xiaomi Wireless Smartphone 521,Electronics,Smartphones,Xiaomi,56415.10,82081.91
+PROD-0469,Fogg Prime Fragrance 763,Beauty & Personal Care,Fragrances,Fogg,495.79,673.03
+PROD-0470,Head & Shoulders Classic Haircare 170,Beauty & Personal Care,Haircare,Head & Shoulders,515.43,630.94
+PROD-0471,Decathlon Ergonomic Outdoor & Sports Gear 238,Sports & Fitness,Outdoor & Sports Gear,Decathlon,2261.05,3709.34
+PROD-0472,Wildcraft Pro Bags & Luggage 469,Fashion & Apparel,Bags & Luggage,Wildcraft,1499.13,2069.52
+PROD-0473,Nikon Lite Cameras & Accessorie 684,Electronics,Cameras & Accessories,Nikon,6842.86,9962.72
+PROD-0474,Nivia Plus Yoga & Wellne 369,Sports & Fitness,Yoga & Wellness,Nivia,1173.65,1648.17
+PROD-0475,Nikon Portable Cameras & Accessorie 461,Electronics,Cameras & Accessories,Nikon,61888.29,84174.72
+PROD-0476,Minimalist Deluxe Skincare 359,Beauty & Personal Care,Skincare,Minimalist,1061.84,1372.80
+PROD-0477,Tresemme Ultra Haircare 978,Beauty & Personal Care,Haircare,Tresemme,1018.69,1524.27
+PROD-0478,Sony Smart Cameras & Accessorie 741,electronics,Cameras & Accessories,Sony,28376.78,34480.37
+PROD-0479,Acer Eco Laptop 442,Electronics,Laptops,Acer,24437.15,32525.76
+PROD-0480,boAt Deluxe Audio & Headphone 732,Electronics,Audio & Headphones,boAt,638.52,884.17
+PROD-0481,Sugar Essential Makeup 650,Beauty & Personal Care,Makeup,Sugar,2502.25,3140.33
+PROD-0482,American Tourister Compact Bags & Luggage 599,Fashion & Apparel,Bags & Luggage,American Tourister,2246.41,3058.07
+PROD-0483,SanDisk Plus Computer Accessorie 990,Electronics,Computer Accessories,SanDisk,1099.30,1624.93
+PROD-0484,Nivea Lite Skincare 127,Beauty & Personal Care,Skincare,Nivea,384.53,516.60
+PROD-0485,Morphy Richards Eco Small Appliance 272,Home & Kitchen,Small Appliances,Morphy Richards,1635.36,1966.92
+PROD-0486,Lakme Eco Makeup 596,Beauty & Personal Care,Makeup,Lakme,1013.79,1684.06
+PROD-0487,FabIndia Eco Women's Ethnic Wear 200,Fashion & Apparel,Women's Ethnic Wear,FabIndia,5286.00,6978.21
+PROD-0488,Lenovo Ergonomic Laptop 322,Electronics,Laptops,Lenovo,83342.79,125224.24
+PROD-0489,Rupa Portable Fiction & Non-Fiction 427,Books & Stationery,Fiction & Non-Fiction,Rupa,401.90,642.75
+PROD-0490,Decathlon Pro Gym & Fitness Equipment 132,Sports & Fitness,Gym & Fitness Equipment,Decathlon,925.97,1218.50
+PROD-0491,Scholastic Lite Fiction & Non-Fiction 435,Books & Stationery,Fiction & Non-Fiction,Scholastic,541.19,715.03
+PROD-0492,Solimo Plus Home Decor 564,Home & Kitchen,Home Decor,Solimo,2015.92,2839.14
+PROD-0493,Nivia Lite Outdoor & Sports Gear 918,Sports & Fitness,Outdoor & Sports Gear,Nivia,1595.88,2224.61
+PROD-0494,Pigeon Smart Cookware & Dinnerware 537,Home & Kitchen,Cookware & Dinnerware,Pigeon,2189.44,3487.21
+PROD-0495,Fire-Boltt Pro Smartwatches & Wearable 103,Electronics,Smartwatches & Wearables,Fire-Boltt,22853.85,30539.73
+PROD-0496,Colorbar Deluxe Makeup 397,Beauty & Personal Care,Makeup,Colorbar,2334.80,3026.02
+PROD-0497,Faber-Castell Eco Office Stationery 609,Books & Stationery,Office Stationery,Faber-Castell,680.23,937.04
+PROD-0498,Hawkins Eco Cookware & Dinnerware 382,Home & Kitchen,Cookware & Dinnerware,Hawkins,1666.89,2538.95
+PROD-0499,Lifelong Premium Gym & Fitness Equipment 288,Sports & Fitness,Gym & Fitness Equipment,Lifelong,3657.26,6026.36
+PROD-0500,Scholastic Ergonomic Fiction & Non-Fiction 199,Books & Stationery,Fiction & Non-Fiction,Scholastic,340.74,542.26
+PROD-0014,TP-Link Classic Computer Accessorie 231,Electronics,Computer Accessories,TP-Link,6529.66,8618.13
+PROD-0046,Rupa Premium Fiction & Non-Fiction 283,Books & Stationery,Fiction & Non-Fiction,Rupa,151.23,235.09
+PROD-0022,Penguin Essential Fiction & Non-Fiction 641,Books & Stationery,Fiction & Non-Fiction,Penguin,373.50,482.99
+PROD-0035,Morphy Richards Wireless Small Appliance 548,Home & Kitchen,Small Appliances,Morphy Richards,3395.97,4692.65
+PROD-0004,Dell Compact Laptop 471,Electronics,Laptops,Dell,91884.02,144890.86

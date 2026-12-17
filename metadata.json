@@ -1,0 +1,8 @@
+{
+  "name": "Remix E-Commerce Customer \u0026 Sales Analytics",
+  "description": "Phase 1: Data Foundation, Engineering Pipeline, Data Quality Auditing, Relational Datasets \u0026 Exploratory Profiling",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
